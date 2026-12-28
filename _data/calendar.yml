@@ -1,0 +1,140 @@
+- week: 1
+  days:
+    - date: "1/4"
+      lecture: 1
+      topics: "Course logistics"
+      readings:
+        - title: Course syllabus
+          link: "#syllabus"
+    - date: "1/6"
+      lecture: 2
+      topics: "Introduction to NLP and linguistic background"
+    - date: "1/8"
+      lecture: 3
+      topics: "Early NLP and its relevance today"
+      quiz: "Quiz 1 (syllabus)"
+
+- week: 2
+  days:
+    - date: "1/11"
+      lecture: 4
+      topics: "Text classification: basics and evaluation"
+    - date: "1/13"
+      lecture: 5
+      topics: "Text classification: feed-forward networks"
+    - date: "1/15"
+      lecture: 6
+      topics: "Text classification tasks"
+      quiz: "Quiz 2"
+
+- week: 3
+  days:
+    - date: "1/18"
+      topics: "Martin Luther King Jr. Day (no class)"
+    - date: "1/20"
+      lecture: 8
+      topics: "Generative models: bag of words"
+    - date: "1/22"
+      lecture: 9
+      topics: "Generative models: hidden Markov models"
+      quiz: "Quiz 3"
+
+- week: 4
+  days:
+    - date: "1/25"
+      lecture: 10
+      topics: "Unigram language models"
+    - date: "1/27"
+      lecture: 11
+      topics: "N-gram language models"
+    - date: "1/29"
+      lecture: 12
+      topics: "Tokenization: unigram models and byte-pair encoding"
+      quiz: "Quiz 4"
+      homework: "HW1 due"
+
+- week: 5
+  days:
+    - date: "2/1"
+      lecture: 13
+      topics: "Tokenization: pre-tokenization rules"
+    - date: "2/3"
+      lecture: 14
+      topics: "Embeddings and Word2Vec"
+    - date: "2/5"
+      lecture: 15
+      topics: "Sequence models, RNNs, and machine translation"
+      quiz: "Quiz 5"
+
+- week: 6
+  days:
+    - date: "2/8"
+      lecture: 16
+      topics: "Attention and the motivation for Transformers"
+    - date: "2/10"
+      lecture: 17
+      topics: "Transformer architecture"
+      readings:
+        - title: The Annotated Transformer
+          link: https://nlp.seas.harvard.edu/annotated-transformer/
+    - date: "2/12"
+      lecture: 18
+      topics: "Transformers for language modeling and machine translation"
+      quiz: "Quiz 6"
+
+- week: 7
+  days:
+    - date: "2/15"
+      topics: "Presidents Day (no class)"
+    - date: "2/17"
+      lecture: 20
+      topics: "LLM development: overview, data, and tokenization"
+    - date: "2/19"
+      lecture: 21
+      topics: "LLM pretraining with self-supervised learning"
+      quiz: "Quiz 7"
+      homework: "HW2 due"
+
+- week: 8
+  days:
+    - date: "2/22"
+      lecture: 22
+      topics: "LLM pretraining, mid-training, and decoding"
+    - date: "2/24"
+      lecture: 23
+      topics: "Decoding, in-context learning, and chain-of-thought prompting"
+    - date: "2/26"
+      lecture: 24
+      topics: "Supervised fine-tuning and instruction tuning"
+      quiz: "Quiz 8"
+
+- week: 9
+  days:
+    - date: "3/1"
+      lecture: 25
+      topics: "Reinforcement learning from human feedback and alignment"
+    - date: "3/3"
+      lecture: 26
+      topics: "Reinforcement learning with verifiable rewards"
+    - date: "3/5"
+      lecture: 27
+      topics: "LLM evaluation"
+      quiz: "Quiz 9"
+
+- week: 10
+  days:
+    - date: "3/8"
+      lecture: 28
+      topics: "LLM interpretability (tentative)"
+    - date: "3/10"
+      lecture: 29
+      topics: "Guest lecture (topic TBD)"
+    - date: "3/12"
+      lecture: 30
+      topics: "Guest lecture (topic TBD)"
+      homework: "HW3 due"
+
+- week: "Finals"
+  days:
+    - date: "3/18"
+      topics: "Final exam, 2:30–4:20 p.m., CSE2 G20"

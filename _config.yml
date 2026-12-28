@@ -1,0 +1,31 @@
+title: Natural Language Processing
+tagline: "CSE 447 / 547M: Natural Language Processing, Winter 2027"
+description: Natural Language Processing at the University of Washington, Winter 2027
+author: Kabir Ahuja and Victoria Ebert
+baseurl: /courses/cse447/27wi
+url: https://courses.cs.washington.edu
+exclude: ["Gemfile", "Gemfile.lock", "LICENSE", "README.md", "deploy.sh", "vendor"]
+
+remote_theme: pmarsceill/just-the-docs@v0.3.3
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+permalink: pretty
+
+quick_links:
+  - name: J&M III
+    url: https://web.stanford.edu/~jurafsky/slp3/
+
+collections:
+  staffers:
+
+defaults:
+  - scope:
+      path: ""
+      type: staffers
+    values:
+      layout: staffer
+      subpath: /assets/images/
+
+plugins:
+  - jekyll-seo-tag
